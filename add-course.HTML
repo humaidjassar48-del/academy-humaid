@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إضافة دورة - أكاديمية حميد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header>
+        <div class="top-bar">
+            <div class="contact-info">
+                <a href="tel:+967775676819">📞 +967775676819</a>
+                <a href="mailto:Humaid@example.com">✉️ Humaid@example.com</a>
+            </div>
+            <div>أهلاً بك في أكاديمية حميد</div>
+        </div>
+        <div class="main-header">
+            <div class="logo">
+                <div class="logo-icon">ح</div>
+                <h1>أكاديمية <span>حميد</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="add-course.html" class="active">إضافة دورة</a></li>
+                    <li><a href="add-lesson.html">إضافة درس</a></li>
+                    <li><a href="about.html">عن الأكاديمية</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- قسم الرئيسية -->
+    <section class="about-hero">
+        <h2>إضافة دورة جديدة</h2>
+        <p>أضف دورتك التعليمية الجديدة لأكاديمية حميد</p>
+    </section>
+
+    <!-- نموذج إضافة الدورة -->
+    <main class="main-content">
+        <div class="form-container">
+            <h2>📚 نموذج إضافة دورة جديدة</h2>
+            <form>
+                <div class="form-group">
+                    <label for="course-name">اسم الدورة:</label>
+                    <input type="text" id="course-name" name="course-name" placeholder="أدخل اسم الدورة" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="course-desc">وصف الدورة:</label>
+                    <textarea id="course-desc" name="course-desc" rows="5" placeholder="اكتب وصفاً شاملاً للدورة"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="course-price">سعر الدورة (دولار):</label>
+                    <input type="number" id="course-price" name="course-price" placeholder="أدخل السعر" min="0">
+                </div>
+                
+                <div class="form-group">
+                    <label for="course-date">تاريخ البدء:</label>
+                    <input type="date" id="course-date" name="course-date">
+                </div>
+                
+                <div class="form-group">
+                    <label for="course-level">مستوى الدورة:</label>
+                    <select id="course-level" name="course-level">
+                        <option value="">اختر المستوى</option>
+                        <option value="beginner">مبتدئ</option>
+                        <option value="intermediate">متوسط</option>
+                        <option value="advanced">متقدم</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="course-image">صورة الدورة:</label>
+                    <input type="url" id="course-image" name="course-image" placeholder="أدخل رابط الصورة">
+                </div>
+                
+                <button type="submit" class="btn" style="width: 100%;">إضافة الدورة</button>
+            </form>
+        </div>
+    </main>
+
+    <a href="index.html" class="back-link">← العودة للرئيسية</a>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h4>أكاديمية حميد</h4>
+                <p>نحن أكاديمية متخصصة في تعليم تقنيات الويب والبرمجة من الصفر.</p>
+            </div>
+            <div class="footer-section">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="add-course.html">إضافة دورة</a></li>
+                    <li><a href="add-lesson.html">إضافة درس</a></li>
+                    <li><a href="about.html">عن الأكاديمية</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li>📍 اليمن - صنعاء</li>
+                    <li>📞 +967775676819</li>
+                    <li>✉️ Humaid@example.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>حقوق النشر محفوظة © 2026 لأكاديمية حميد</p>
+        </div>
+    </footer>
+</body>
+</html>
